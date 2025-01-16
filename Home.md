@@ -11,10 +11,11 @@ Welcome to the faraday wiki!
 
 ## Users that have confirmed they cleaned up their data and everything remaining is needed:
 * Eric Sutton
+* Luis Navarro Dominguez <luis.navarro@colorado.edu>
 
 ## Users that have not replied yet:
 
-* Luis Navarro Dominguez <luis.navarro@colorado.edu>, 
+* 
 * Yunxiang Liu <Yunxiang.Liu@Colorado.EDU>, 
 * Kiera Van Der Sande <Kiera.VanDersande@Colorado.EDU>, 
 * Parker Morris <Parker.Morris@Colorado.EDU>, 
